@@ -1,0 +1,26 @@
+student_budget/
+├── config/
+│   └── db.php
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   ├── auth_check.php
+│   ├── functions.php
+│   ├── expenses.php (expense list)
+│   └── income.php (income list)
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── app.js
+├── auth/
+│   ├── login.php
+│   ├── register.php
+│   └── logout.php
+├── crud/
+│   ├── add.php
+│   ├── edit.php
+│   ├── delete.php
+│   └── get_stats.php
+├── index.php (dashboard)
+└── database.sql
